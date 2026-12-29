@@ -1,0 +1,15 @@
+# Streamlit theme for the PageRank app.
+#
+# These are the same colours the figures in plots.py use, so the app's controls
+# and the charts match: blue #2a78d6 on a #fcfcfb surface.
+
+[theme]
+primaryColor = "#2a78d6"
+backgroundColor = "#fcfcfb"
+secondaryBackgroundColor = "#f0efec"
+textColor = "#0b0b0b"
+font = "sans serif"
+
+[server]
+# Keep the file watcher quiet about the venv on machines without watchdog.
+fileWatcherType = "auto"
