@@ -1,6 +1,3 @@
-## Author
-
-Tauqeer, B.Tech CSE (AI & ML), PES University
 
 # Matrix Eigenvalues and the Google PageRank Algorithm
 
