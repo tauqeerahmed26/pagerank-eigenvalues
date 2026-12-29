@@ -26,8 +26,8 @@ You need Python 3 (developed and tested on Python 3.14; any recent Python 3 shou
 ### 2. Get the code
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/tauqeerahmed26/pagerank-eigenvalues.git
+cd pagerank-eigenvalues
 ```
 
 No git? Click the green **Code** button on GitHub, choose **Download ZIP**, unzip it, and open a terminal inside the folder.
@@ -143,7 +143,9 @@ This is circular (page 1's score depends on page 3's, which depends on page 1's)
 
 Define $H$ by
 
-$$H_{ij} = \begin{cases} 1/\text{outdeg}(j) & \text{if page } j \text{ links to page } i \\ 0 & \text{otherwise} \end{cases}$$
+```math
+H_{ij} = \begin{cases} 1/\text{outdeg}(j) & \text{if page } j \text{ links to page } i \\ 0 & \text{otherwise} \end{cases}
+```
 
 Column $j$ describes what page $j$ does with its links, so **every column sums to 1**. A matrix with that property is called _column-stochastic_, and it maps probability vectors to probability vectors.
 
@@ -155,14 +157,14 @@ so **r is an eigenvector of H with eigenvalue 1**. Every column-stochastic matri
 
 For the four-page example, with links $\{1 \to 2,3,4;\; 2 \to 3,4;\; 3 \to 1;\; 4 \to 1,3\}$:
 
-$$
+```math
 H = \begin{pmatrix}
 0 & 0 & 1 & 1/2 \\
 1/3 & 0 & 0 & 0 \\
 1/3 & 1/2 & 0 & 1/2 \\
 1/3 & 1/2 & 0 & 0
 \end{pmatrix}
-$$
+```
 
 The first column is $1/3$ in three places because page 1 has three outlinks; the third column is a single 1 because page 3 links only to page 1.
 
